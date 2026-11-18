@@ -28,3 +28,12 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application structure
+- Keep the requested long-form page at `/` with in-page section navigation; privacy and legal disclosures are independent routes so they are directly accessible.
+- Keep presentation roles, colors, fonts and motion in `src/styles.css` and interactive controls in the shared Button system to ensure visual consistency.
+- Validate contact input using a shared Zod schema in the browser and server function; store leads server-side with no visitor read policies to protect contact data.
+- Use a unique request identifier for idempotent contact writes; never report success until storage succeeds.
+- Keep verified contact, video and canonical values in site configuration; absent contact details must lead to the form rather than fabricated destinations.
+- Emit analytics events only after optional analytics consent; load no tracking provider without owner-supplied identifiers.
+- Use CDN asset pointers for uploaded media; the portrait-derived silent demonstration video is explicitly labeled and replaced by the configured real video.

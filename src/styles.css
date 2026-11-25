@@ -208,8 +208,9 @@
 .method-item h3 { font-size: 21px; line-height: 1.35; margin: 20px 0 13px; }
 .method-item p { font-size: 15px; color: var(--muted-foreground); }
 #sobre .two-col { align-items: center; }
-.contact-photo { width: 100%; max-width: 420px; height: 440px; object-fit: cover; object-position: center 20%; border-radius: 200px 200px 24px 24px; margin-top: 36px; box-shadow: var(--shadow-soft); }
-@media (max-width: 767px) { .contact-photo { height: 360px; border-radius: 160px 160px 20px 20px; } }
+.atuacao-intro { align-items: center; margin-bottom: 72px; }
+.feature-photo { width: 100%; max-width: 440px; height: 580px; justify-self: center; object-fit: cover; object-position: center 20%; border-radius: 220px 220px 24px 24px; box-shadow: var(--shadow-soft); }
+@media (max-width: 767px) { .feature-photo { height: 440px; max-width: 340px; border-radius: 170px 170px 20px 20px; } .atuacao-intro { margin-bottom: 48px; } }
 .about-photo { width: 100%; max-width: 480px; height: 620px; justify-self: center; object-fit: cover; object-position: center top; border: 1px solid var(--border-soft); border-radius: 240px 240px 28px 28px; box-shadow: var(--shadow-editorial); }
 .about-copy p { font-size: 15px; color: var(--muted-foreground); margin: 18px 0; }
 .signature { border-top: 1px solid var(--border-soft); margin-top: 30px; padding-top: 25px; }

@@ -7,8 +7,8 @@
   --radius: 1rem;
   --background: oklch(0.985034858 0.004106514 91.445662982);
   --foreground: oklch(0.274133027 0.004692597 67.630210031);
-  --primary: #00674f;
-  --primary-hover: #00523f;
+  --primary: #153828;
+  --primary-hover: #0e281c;
   --primary-foreground: #ffffff;
   --primary-soft: color-mix(in oklab, var(--primary) 6%, var(--background));
   --secondary: oklch(0.968452597 0.011937542 101.480874996);

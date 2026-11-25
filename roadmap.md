@@ -1,4 +1,5 @@
 # Page delivery
+- [x] Refinar a página com uma direção leve e editorial: formas suaves, mais respiro e detalhes delicados, preservando conteúdo e funcionalidades; verificar desktop e celular.
 - [x] Apply emerald green #00674F, use both supplied portraits, remove the twelve requested eyebrow headings and stack every contact field; verify desktop and mobile.
 - [x] Apply requested green palette, new portrait, light sans-serif headings, Civil Procedure qualification and testimonial carousel; verify desktop and mobile.
 - [x] Implement the thirteen sections with the supplied identity and portrait.

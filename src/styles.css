@@ -7,8 +7,8 @@
   --radius: 1rem;
   --background: oklch(0.985034858 0.004106514 91.445662982);
   --foreground: oklch(0.274133027 0.004692597 67.630210031);
-  --primary: #153828;
-  --primary-hover: #0e281c;
+  --primary: #00674f;
+  --primary-hover: #00523f;
   --primary-foreground: #ffffff;
   --primary-soft: color-mix(in oklab, var(--primary) 6%, var(--background));
   --secondary: oklch(0.968452597 0.011937542 101.480874996);
@@ -99,12 +99,12 @@
   align-items: center;
   gap: 24px;
 }
-.brand { display: flex; align-items: center; gap: 16px; color: var(--primary); text-decoration: none; min-width: 0; }
-.brand-mark { font-family: var(--font-brand); font-size: 13px; line-height: 1.15; overflow: visible; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; width: 26px; height: 70px; border: 1px solid var(--primary); outline: 1px solid var(--brand-sand); outline-offset: -4px; padding: 4px 8px; box-sizing: content-box; flex-shrink: 0; }
+.brand { display: flex; align-items: center; gap: 14px; color: var(--primary); text-decoration: none; min-width: 0; }
+.brand-mark { font-family: var(--font-brand); font-size: 12px; line-height: 1.15; overflow: visible; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 23px; height: 62px; border: 1px solid var(--primary); outline: 1px solid var(--brand-sand); outline-offset: -4px; padding: 3px 7px; box-sizing: content-box; flex-shrink: 0; }
 .brand-mark i { width: 3px; height: 3px; border-radius: 50%; background: var(--brand-sand); }
-.brand-rule { width: 1px; height: 46px; background: var(--brand-sand); opacity: .8; flex-shrink: 0; }
-.brand-name { font-family: var(--font-brand); font-weight: 400; font-size: 20px; line-height: 1.1; text-transform: uppercase; letter-spacing: .05em; text-align: center; }
-.brand-sub { font-family: var(--font-brand-sub); font-weight: 500; font-size: 8.5px; line-height: 2; margin-top: 4px; white-space: nowrap; text-transform: uppercase; letter-spacing: .34em; color: var(--brand-sand); text-align: center; }
+.brand-rule { width: 1px; height: 41px; background: var(--brand-sand); opacity: .8; flex-shrink: 0; }
+.brand-name { font-family: var(--font-brand); font-weight: 400; font-size: 18px; line-height: 1.1; text-transform: uppercase; letter-spacing: .05em; text-align: center; }
+.brand-sub { font-family: var(--font-brand-sub); font-weight: 500; font-size: 7.5px; line-height: 2; margin-top: 3px; white-space: nowrap; text-transform: uppercase; letter-spacing: .32em; color: var(--brand-sand); text-align: center; }
 .desktop-nav { display: flex; align-items: center; gap: 30px; font-size: 12px; }
 .desktop-nav > a:not([data-slot]) { text-decoration: none; }
 .desktop-nav > a { color: var(--muted-foreground); transition: color 180ms ease; }
@@ -310,10 +310,10 @@
 @media (max-width: 767px) {
   .container { width: calc(100% - 40px); }
   .header-inner { height: 84px; gap: 16px; }
-  .brand-mark { width: 22px; height: 56px; font-size: 11px; gap: 2px; padding: 4px 6px; }
-  .brand-rule { height: 38px; }
-  .brand-name { font-size: 15px; letter-spacing: .03em; white-space: nowrap; }
-  .brand-sub { font-size: 7px; letter-spacing: .2em; }
+  .brand-mark { width: 19px; height: 50px; font-size: 10px; gap: 2px; padding: 3px 5px; }
+  .brand-rule { height: 33px; }
+  .brand-name { font-size: 13.5px; letter-spacing: .03em; white-space: nowrap; }
+  .brand-sub { font-size: 6.5px; letter-spacing: .2em; }
   .brand { gap: 13px; }
   .desktop-nav { display: none; }
   .mobile-menu { display: block; }

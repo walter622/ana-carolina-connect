@@ -1,4 +1,5 @@
 # Page delivery
+- [x] Apply requested green palette, new portrait, light sans-serif headings, Civil Procedure qualification and testimonial carousel; verify desktop and mobile.
 - [x] Implement the thirteen sections with the supplied identity and portrait.
 - [x] Validate and securely store contact requests; verify a real test submission.
 - [x] Add privacy, legal disclosures, consent-aware event hooks and route metadata.

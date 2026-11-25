@@ -37,3 +37,4 @@ use the editor.
 - Keep verified contact, video and canonical values in site configuration; absent contact details must lead to the form rather than fabricated destinations.
 - Emit analytics events only after optional analytics consent; load no tracking provider without owner-supplied identifiers.
 - Use CDN asset pointers for uploaded media; the portrait-derived silent demonstration video is explicitly labeled and replaced by the configured real video.
+- Keep owner-approved testimonial entries in the dedicated testimonial component and use the shared Embla carousel so added entries retain touch and keyboard navigation.

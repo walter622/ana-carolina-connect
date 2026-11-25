@@ -5,7 +5,7 @@
 :root {
  --radius: .375rem;
  --background: oklch(0.985034858 0.004106514 91.445662982); --foreground: oklch(0.274133027 0.004692597 67.630210031);
- --primary: #28594B; --primary-hover: #1E453A; --primary-foreground: #FFFFFF;
+ --primary: #00674F; --primary-hover: #00523F; --primary-foreground: #FFFFFF;
  --secondary: oklch(0.968452597 0.011937542 101.480874996); --secondary-foreground: var(--foreground);
  --muted: var(--secondary); --muted-foreground: oklch(0.495948031 0.008969083 61.314278350);
  --accent: var(--secondary); --accent-foreground: var(--primary);
@@ -113,7 +113,7 @@
 .experience-item h3 { font-size:22px; margin:15px 0; }
 .experience-item p { font-size:15px; color:var(--muted-foreground); }
 .contact-form { border:1px solid var(--border); background:var(--background); padding:35px; border-radius:4px; }
-.form-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.form-grid { display:grid; grid-template-columns:1fr; gap:0; }
 .form-field { display:flex; flex-direction:column; gap:6px; margin-bottom:17px; }
 .form-field label { font-size:11px; font-weight:600; }
 .form-field input,.form-field select,.form-field textarea { width:100%; border:1px solid var(--input); border-radius:3px; min-height:45px; padding:11px 12px; font:inherit; font-size:15px; background:var(--background); color:var(--foreground); outline:none; }

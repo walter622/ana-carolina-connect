@@ -13,7 +13,6 @@ export function Testimonials() {
     <section id="depoimentos" className="section section-alt">
       <div className="container">
         <div className="section-heading center">
-          <span className="eyebrow">DEPOIMENTOS</span>
           <h2>O que dizem os clientes</h2>
         </div>
         <Carousel opts={{ align: 'start', loop: true }} aria-label="Depoimentos de clientes">

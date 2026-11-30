@@ -7,5 +7,9 @@
 - [x] Add privacy, legal disclosures, consent-aware event hooks and route metadata.
 - [x] Verify desktop/mobile layout and tests.
 - [x] Identify missing video, professional registration, contact details and tracking IDs.
-- [ ] Owner must provide real video, OAB registration, WhatsApp, email and Instagram before publication; tracking identifiers and canonical domain remain optional configuration.
+- [x] Add a simple thank-you page with next steps and the verified WhatsApp contact after successful form storage.
+- [x] Replace placeholder testimonials with the three owner-supplied entries.
+- [x] Prepare a consent-aware, once-only lead conversion event without counting direct thank-you visits.
+- [ ] Owner must provide the Meta Pixel ID before conversion tracking can be connected to Meta.
+- [ ] Owner must provide real video, OAB registration, email and Instagram before publication; canonical domain remains optional configuration.
 - [ ] Owner email notifications require a verified owned domain on a paid plan, recipient address and subsequent activation of notifications.
